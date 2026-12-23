@@ -1,5 +1,6 @@
 package com.RiianSiilva.mail_tag.test;
 
+import com.RiianSiilva.mail_tag.model.Label;
 import com.RiianSiilva.mail_tag.model.MailAccount;
 import com.RiianSiilva.mail_tag.model.ProvedorEmail;
 
@@ -14,5 +15,14 @@ public class mainTest {
          System.out.println(mailAccount.estaDisponivel());
          mailAccount.registrarSinc(LocalDateTime.now());
          System.out.println(mailAccount.getUltimaSincronizacao());
+
+         System.out.println("---------------");
+
+         Label label = new Label( 1L, "Rian", "verde", true, "1");
+         System.out.println(label.getNome());
+         label.renomear("RianSilva");
+         System.out.println(label.getNome());
+
+
     }
 }
