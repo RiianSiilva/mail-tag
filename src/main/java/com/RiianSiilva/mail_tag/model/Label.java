@@ -69,7 +69,6 @@ public class Label {
         ativa = false;
     }
 
-
     public Long getId() {
         return id;
     }

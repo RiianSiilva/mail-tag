@@ -8,12 +8,12 @@ public class FilterRule {
     private String remetenteTem;
     private String assuntoContem;
     private String palavraChave;
-    private TipoAcao tipoAcaoFiltro;
+    private TipoAcaoFiltro tipoAcaoFiltro;
     private int prioridade;
     private boolean ativa;
     private LocalDateTime criada;
 
-    public FilterRule(Long id, String nome, String remetenteTem, String assuntoContem, String palavraChave, TipoAcao tipoAcaoFiltro, int prioridade, boolean ativa) {
+    public FilterRule(Long id, String nome, String remetenteTem, String assuntoContem, String palavraChave, TipoAcaoFiltro tipoAcaoFiltro, int prioridade, boolean ativa) {
         if (prioridade <= 0) {
             throw new IllegalArgumentException("Prioridade deve ser maior que zero");
         }
@@ -86,7 +86,7 @@ public class FilterRule {
         return palavraChave;
     }
 
-    public TipoAcao getTipoAcaoFiltro() {
+    public TipoAcaoFiltro getTipoAcaoFiltro() {
         return tipoAcaoFiltro;
     }
 
